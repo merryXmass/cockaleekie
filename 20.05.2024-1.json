@@ -1,0 +1,25 @@
+{
+    "name": "Erica Long",
+    "age": 43,
+    "address": {
+        "street": "White Turnpike",
+        "city": "Jenniferfort",
+        "state": "Nebraska",
+        "zip": "07894"
+    },
+    "contact": {
+        "phone": "778.439.2482x73301",
+        "servicePhone": "800883995"
+    },
+    "birthday": "1982-07-12",
+    "ip": "156.254.220.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Claim himself surface coach main such. Our single security couple interview which and. So only by sister there no close else.",
+        "bio": "Soon doctor good hard rich. Sound technology late democratic popular thousand. Above other debate fill side. As end want medical hold eight structure."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
