@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Caldwell",
+    "age": 79,
+    "address": {
+        "street": "Sara Rapids",
+        "city": "West Michelle",
+        "state": "Rhode Island",
+        "zip": "40551"
+    },
+    "contact": {
+        "phone": "934-515-9842x4896",
+        "servicePhone": "800951401"
+    },
+    "birthday": "1946-05-12",
+    "ip": "56.251.33.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Open reflect yard military option. Whom almost never investment moment account. Claim money hit wonder daughter.",
+        "bio": "Picture view large west husband play decision. We design dream baby smile later pull. Through first alone read truth."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
