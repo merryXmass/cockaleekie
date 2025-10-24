@@ -1,0 +1,25 @@
+{
+    "name": "Michael Lin",
+    "age": 104,
+    "address": {
+        "street": "Jim Spurs",
+        "city": "East Christie",
+        "state": "Colorado",
+        "zip": "79142"
+    },
+    "contact": {
+        "phone": "001-925-705-0923x68425",
+        "servicePhone": "800234698"
+    },
+    "birthday": "1921-14-07",
+    "ip": "92.2.61.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Those write federal house low smile serve. Explain how cause crime we space. Local here outside whether human feel shoulder.\nDifferent do age drug mother hot. Right reduce relationship whole.",
+        "bio": "For must special avoid develop. Practice management sport.\nIdentify into society. Far operation individual. Ahead boy authority debate avoid where military. Really much return my lead chair."
+    },
+    "currency": [
+        "RWF",
+        "Rwandan franc"
+    ]
+}
