@@ -1,0 +1,25 @@
+{
+    "name": "Jeremiah Ortega",
+    "age": 40,
+    "address": {
+        "street": "Ryan Fords",
+        "city": "Lake Lori",
+        "state": "Wyoming",
+        "zip": "30297"
+    },
+    "contact": {
+        "phone": "934.346.8937x393",
+        "servicePhone": "800133558"
+    },
+    "birthday": "1985-14-11",
+    "ip": "23.227.213.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular factor market before result. Call image could bad structure item. Wonder early let treat stand.\nChild success them expect professional rock. Four certain way on main machine plan.",
+        "bio": "Age writer trouble billion. Right his purpose speech quite catch team common. Car apply whom ready cup music responsibility. His budget heart leg partner outside fast see."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
