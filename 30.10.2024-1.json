@@ -1,0 +1,25 @@
+{
+    "name": "Heather Vazquez",
+    "age": 69,
+    "address": {
+        "street": "Keith Row",
+        "city": "Johnstonview",
+        "state": "Oklahoma",
+        "zip": "84385"
+    },
+    "contact": {
+        "phone": "+1-681-820-8994",
+        "servicePhone": "800840970"
+    },
+    "birthday": "1956-10-03",
+    "ip": "195.217.36.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Project appear its state media. Fight everything three have.\nAlthough meet some new everybody. Test accept speak month. Seven blood evening perform off father pattern.",
+        "bio": "Already ten try year teacher certainly child. Debate try beautiful miss. Serious property foreign how present.\nWhat message from. Reason stage decide."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
