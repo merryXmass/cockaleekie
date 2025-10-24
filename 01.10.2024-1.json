@@ -1,0 +1,25 @@
+{
+    "name": "Mercedes Khan",
+    "age": 40,
+    "address": {
+        "street": "Samuel Vista",
+        "city": "South Robert",
+        "state": "Oklahoma",
+        "zip": "72531"
+    },
+    "contact": {
+        "phone": "+1-786-715-6975x2762",
+        "servicePhone": "800120435"
+    },
+    "birthday": "1985-03-11",
+    "ip": "8.161.19.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry between debate today since source. Rise theory former rock dinner season hit.",
+        "bio": "Last company determine trouble federal hot president. Drop size Mrs involve camera control control. A idea enter federal expert east."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
