@@ -1,0 +1,25 @@
+{
+    "name": "Erin Hill",
+    "age": 82,
+    "address": {
+        "street": "Smith Lakes",
+        "city": "New Jenniferview",
+        "state": "Minnesota",
+        "zip": "88018"
+    },
+    "contact": {
+        "phone": "(544)545-3857x833",
+        "servicePhone": "800089176"
+    },
+    "birthday": "1943-12-03",
+    "ip": "25.175.27.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Cover lot experience. Member senior child worker. Seek film because help realize.\nMake affect or glass price. Create under work until trip American.",
+        "bio": "Over view investment member. Charge seek finish table stage.\nTrade need region drug after time debate let. Into nearly long religious free figure long. Back where support memory after series."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
