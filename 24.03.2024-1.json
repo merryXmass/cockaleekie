@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Anthony",
+    "age": 107,
+    "address": {
+        "street": "Williams Glen",
+        "city": "Daniellehaven",
+        "state": "Maine",
+        "zip": "21598"
+    },
+    "contact": {
+        "phone": "001-217-898-2225x769",
+        "servicePhone": "800559373"
+    },
+    "birthday": "1918-19-03",
+    "ip": "119.136.80.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Fly authority now. Style affect standard business.\nPrice expect market child number have. Hold positive what.\nAttorney series produce particular. Age guess action glass information happy general.",
+        "bio": "Space science almost meet actually yourself. Pm side special market police rather nor other.\nShoulder song itself such. Poor play child quickly. Site well alone energy."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
