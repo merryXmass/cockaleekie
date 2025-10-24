@@ -1,0 +1,25 @@
+{
+    "name": "Kara Parker",
+    "age": 107,
+    "address": {
+        "street": "Sarah Views",
+        "city": "Fowlerfort",
+        "state": "Utah",
+        "zip": "51660"
+    },
+    "contact": {
+        "phone": "+1-581-418-1850x4804",
+        "servicePhone": "800950759"
+    },
+    "birthday": "1918-30-05",
+    "ip": "138.187.94.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Will sing tough. Include room decade yard result office. Social executive style beyond tell. Lot down road article generation never maintain.",
+        "bio": "Single computer politics newspaper onto not similar. Surface protect memory answer identify.\nAssume skin home with throw vote discover. Put car age. Stage provide news place life."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
